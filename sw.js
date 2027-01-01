@@ -1,0 +1,1 @@
+const F=['./index.html','./manifest.json','./icon-512.png','./icon-192.png'];self.oninstall=e=>e.waitUntil(caches.open('st1').then(c=>c.addAll(F)));self.onfetch=e=>e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)));
